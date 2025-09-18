@@ -1,0 +1,58 @@
+http://localhost:4004/odata/v4/CatalogService/$metadata
+Content-Type: application/json
+
+###
+
+http://localhost:4004/odata/v4/CatalogService/EmployeeDetails
+
+
+###
+
+http://localhost:4004/odata/v4/CatalogService/EmployeeDetails/02BD2137-0890-1EEA-A6C2-BB55C19787FB
+
+###
+PATCH http://localhost:4004/odata/v4/CatalogService/EmployeeDetails/02BD2137-0890-1EEA-A6C2-BB55C19787FB
+Content-Type: application/json
+
+{
+    "salaryAmount" :"159999.00"
+
+}
+
+### Update PODEtails
+http://localhost:4004/odata/v4/CatalogService/PoDetails
+Content-Type: application/json
+
+###
+POST http://localhost:4004/odata/v4/CatalogService/PoDetails('74867AD200E41EDBA5D8B0C98DC28052')/CatalogService.increasePrice
+Content-Type: application/json
+
+###
+GET http://localhost:4004/odata/v4/CatalogService/PoDetails('74867AD200E41EDBA5D8B0C98DC28052')/CatalogService.largestOrder()
+Content-Type: application/json
+### Create new Employee
+
+### Create new employee
+POST http://localhost:4004/odata/v4/CatalogService/createEmployee
+Content-Type: application/json
+ 
+{
+   
+      "accountNumber": "111224657",
+      "bankId": "510000612",
+      "bankName": "My Bank of HDFC",
+      "email": "ankita.spring@itelo.info",
+      "gender": "M",
+      "language": "E",
+      "loginName": "ANKITA",
+      "nameFirst": "Sally",
+      "nameInitials": null,
+      "nameLast": "Spring",
+      "nameMiddle": null,
+      "phone": "+1 224 374 524",
+      "salaryAmount": "55549.00"
+}
+
+### Call function
+http://localhost:4004/odata/v4/CatalogService/getProducts('USD')
+
