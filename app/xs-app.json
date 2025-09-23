@@ -7,7 +7,7 @@
             "source": "^/capapplication/webapp/(.*)",
             "target" :"$1",
             "localDir" :"capapplication/webapp/",
-            "authenticationType": "xsuaa"
+            "authenticationType": "xsuaa" 
         },
         {
           
